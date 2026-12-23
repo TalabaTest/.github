@@ -2,7 +2,7 @@
 
 <a href="https://testassistent-web.vercel.app"><img src="assets/banner.webp" alt="TalabaTest — fayl yoki mavzudan bir necha soniyada tayyor test" width="100%"></a>
 
-<br><br>
+<br>
 
 <a href="https://testassistent-web.vercel.app/TalabaTest.apk"><img src="https://img.shields.io/badge/Android-APK_yuklab_olish-C4F561?style=for-the-badge&logo=android&logoColor=C4F561&labelColor=07130D" alt="Android uchun APK yuklab olish"></a>
 <a href="https://testassistent-web.vercel.app"><img src="https://img.shields.io/badge/Web-Brauzerda_ochish-86E06C?style=for-the-badge&logo=googlechrome&logoColor=86E06C&labelColor=07130D" alt="Brauzerda ochish"></a>
@@ -14,8 +14,6 @@
 Konspektingizni yuklang yoki mavzuni yozing, savollarni AI tayyorlaydi.
 
 </div>
-
-<br>
 
 ## Imkoniyatlar
 
@@ -54,25 +52,28 @@ Bilganingizni o'ngga, bilmaganingizni chapga suring va mavzuni tez takrorlang.
 
 <img src="assets/screens.webp" alt="Ilova ekranlari: savol, natija va kartochka" width="100%">
 
-<br>
-
 ## Kimlar uchun
 
-| | |
-|:--|:--|
-| 🎓 **Talabalar** | O'z testlarini yaratadi va universitet biriktirgan testlarni ishlaydi |
-| 🏛️ **Universitetlar** | Testni yo'nalish va kurs bo'yicha biriktiradi, natijalarni Excel'ga yuklab oladi |
-| 🙋 **Mustaqil o'rganuvchilar** | Istalgan mavzuda mashq qiladi va natijasini kuzatib boradi |
-
-<br>
+<table>
+<tr>
+<td width="35%">🎓 <b>Talabalar</b></td>
+<td>O'z testlarini yaratadi va universitet biriktirgan testlarni ishlaydi</td>
+</tr>
+<tr>
+<td width="35%">🏛️ <b>Universitetlar</b></td>
+<td>Testni yo'nalish va kurs bo'yicha biriktiradi, natijalarni Excel'ga yuklab oladi</td>
+</tr>
+<tr>
+<td width="35%">🙋 <b>Mustaqil o'rganuvchilar</b></td>
+<td>Istalgan mavzuda mashq qiladi va natijasini kuzatib boradi</td>
+</tr>
+</table>
 
 ## Qahramoningizni tanlang
 
 Beshta qahramondan birini tanlang, ilova dizayni uning rangiga moslashadi.
 
 <img src="assets/heroes.webp" alt="Qahramonlar: Uchqun, Ziyrak, Aqlvoy, Sho'xcha, Momiq" width="100%">
-
-<br>
 
 ## Texnologiyalar
 
